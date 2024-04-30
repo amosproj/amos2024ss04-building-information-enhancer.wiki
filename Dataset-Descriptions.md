@@ -1,0 +1,46 @@
+
+- https://raw.githubusercontent.com/datasets/airport-codes/master/data/airport-codes.csv
+	- description: List of all Airports with codes and names
+	- necessary precomputations: filter out German Airports
+	- has location data: Yes
+- https://data.deutschebahn.com/static/datasets/haltestellen/D_Bahnhof_2020_alle.CSV
+	- description: List of all german train stations handled by the DB
+	- necessary precomputations: get location data
+	- has location data: No
+- The following are all part of the opentraveldata dataset, mostly concerning airline travel. These are probably not important to us. https://github.com/opentraveldata/opentraveldata/tree/master/opentraveldata
+- https://raw.githubusercontent.com/opentraveldata/opentraveldata/master/opentraveldata/optd_airlines.csv
+	- **description**: List of all Airlines
+	- **necessary precomputations**: ?
+	- **has location data**: No
+-  https://raw.githubusercontent.com/opentraveldata/opentraveldata/master/opentraveldata/optd_aircraft.csv
+	- **description**: List of Aircraft Models
+	- **necessary precomputations**: ?
+	- **has location data**: No
+- https://raw.githubusercontent.com/opentraveldata/opentraveldata/master/opentraveldata/optd_countries.csv
+	- **description**: specific mapping for opentraveldata
+	- **necessary precomputations**: ?
+	- **has location data**: No
+- https://raw.githubusercontent.com/opentraveldata/opentraveldata/master/opentraveldata/optd_por_public_all.csv
+	- **description**: specific mapping for opentraveldata
+	- **necessary precomputations**: ?
+	- **has location data**: No
+- https://gdz.bkg.bund.de/index.php/default/geographische-gitter-fur-deutschland-in-utm-projektion-geogitter-national.html
+	- **description**: A geogrid separation of Germany. More Info: https://sg.geodatenzentrum.de/web_public/gdz/dokumentation/deu/geogitter.pdf
+	- **necessary precomputations**: None
+	- **has location data**: (Yes)
+- https://raw.githubusercontent.com/datasets/geo-countries/master/data/countries.geojson
+	- **description**: Countries with their Borders
+	- **necessary precomputations**: Filter out relevant countries
+	- **has location data**: Yes
+- https://www.oekobaudat.de/OEKOBAU.DAT/resource/datastocks/c391de0f-2cfd-47ea-8883-c661d294e2ba/exportCSV
+	- **description**: "eine vereinheitlichte Datenbasis für die Ökobilanzierung von Bauwerken". Gives the Egological impact for different building materials
+	- **necessary precomputations**: filter for relevant entries.
+	- **has location data**: No
+- http://oekobaudat.de/OEKOBAU.DAT/resource/categorySystems/OEKOBAU.DAT?format=xls
+	- **description**: List of Categories as a supplement to the above.
+	- **necessary precomputations**: May be used to filter the above.
+	- **has location data**: No
+- https://gigabitgrundbuch.bund.de/GIGA/DE/MobilfunkMonitoring/Downloads/start.html
+	- **description**: Data for the mobile coverage in germany. Also offers Data for individual providers and coverage "holes".
+	- **necessary precomputations**: ?
+	- **has location data**:  available in the geopackage format (might fit together with the geogrids)
