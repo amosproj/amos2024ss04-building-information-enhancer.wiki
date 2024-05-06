@@ -1,3 +1,8 @@
+
+
+
+## 28.04.24 Meeting Frontend Concept
+
 ### Participants
 * Celine Pöhl
 * Lucas Nandico
