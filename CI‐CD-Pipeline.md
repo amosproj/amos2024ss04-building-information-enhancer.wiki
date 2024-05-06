@@ -17,7 +17,7 @@ We are taking full advantage of the GitHub Actions workflows, for both pull requ
 
 ### Automatic Deployment
 
-For the deployment of our service (both production and testing), we are using Ubuntu VMs hosted by the [Hetzner](https://www.hetzner.com/de/) hosting provider. When a deploy action is started, all Docker Images are built and uploaded to the `ghcr.io` container images repository, an SSH connection is made, and the newest container images are pulled and deployed by the appropriate server.
+For the deployment of our service (both production and testing), we are using Ubuntu VMs hosted by the [Hetzner](https://www.hetzner.com/de/) hosting provider. When a deploy action is started, all Docker Images are built and uploaded to the `ghcr.io` container images repository, an SSH connection is made, and the newest container images are pulled and deployed by the appropriate server. The servers are restricted to only allow incoming connections for HTTP, HTTPS, and SSH protocols.
 
 ### Sprint Candidate
 
