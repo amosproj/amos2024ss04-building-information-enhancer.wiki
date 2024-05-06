@@ -2,7 +2,8 @@ In order to follow the principles of agile development, thus making the deployme
 
 ### CI-CD Pipeline Architecture
 
-![CI-CD Pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/assets/9498156/e10a6d12-b4e8-4cef-af4b-4f0d61b9dd70)
+![CI-CD Pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/assets/9498156/beabb447-aed5-40b5-820a-c9873f519c20)
+
 
 ### GitHub Actions
 
