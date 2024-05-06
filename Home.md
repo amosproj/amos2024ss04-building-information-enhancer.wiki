@@ -7,4 +7,4 @@ Welcome to the `Building Information Enhancer` project wiki! Here you can find a
 ### System Architecture
   - [Frontend Architecture](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Frontend-Architecture)
   - [Backend Architecture](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Backend-Architecture)
-  - [CI/CD Pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/CI-CD-Pipeline)
+  - [CI/CD Pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/CI%E2%80%90CD-Pipeline)
