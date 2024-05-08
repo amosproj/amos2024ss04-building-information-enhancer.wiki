@@ -1,19 +1,19 @@
 ## General scenarios
 
-Request List of Data Sets
+Get List of Data Sets
 
-Retrieve Data Set
+Get Data Set
 - Give whole Data Set / Give Parts of Data Set
 - Corresponds to long latt + display value
 
-Retrieve Data Set Visualization Properties
+Get Data Set Visualization Properties
 - Show single points / interpolate
 - Coloring? -> Type of Data to determine visualizatiom
 - Marker Icons
 
-Request Adress (if applicable) for Long/latt
+Get search suggestions
 
-Request Data for Area (Polygon) / Address (Transformed to longlatt) / Identifier ("Bavaria") / Longitude, Lattitude
+Get Data for Area (Polygon) / Address (Transformed to longlatt) / Identifier ("Bavaria") / Longitude, Lattitude
 - Specific Data as a result of the currently show map, (small data visualize?)
 - General Data applicable to this area / long+latt
 - Special Callbacks/Commands applicable for this area / long+latt
