@@ -29,6 +29,7 @@
 3. Simplify FE concept for presenting, getting started, prioritizing
 
 **Simplified version by Oli**
+
 This should be the basis of what will be implemented in the upcoming sprint(s), may be refined after meeting with IP
 
 **Draft for presenting to IP** 
