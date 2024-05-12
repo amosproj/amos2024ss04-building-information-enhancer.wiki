@@ -5,6 +5,7 @@
 # 2. Team meeting 24.04
 
 # All-Hands meeting 3.05
+**Goal:**
 
 # FE refinement 3.05
 **Goal:** Discuss FE concepts based on previously created requirements: (https://docs.google.com/document/d/1Y8mXNuit3eA8AI3zsE1gk8xR9Givt_Uvndifn5rclHE/edit#heading=h.nyheprkbuwq0)
