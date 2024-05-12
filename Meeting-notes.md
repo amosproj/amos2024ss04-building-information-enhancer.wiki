@@ -29,7 +29,9 @@
 3. Simplify FE concept for presenting, getting started, prioritizing
 
 **Simplified version by Oli**
+
 This should be the basis of what will be implemented in the upcoming sprint(s), may be refined after meeting with IP
+
 <img width="612" alt="image" src="https://github.com/amosproj/amos2024ss04-building-information-enhancer/assets/46463790/7cc1d2d9-f81a-43cd-8559-67d6060a4341">
 
 For beginning of the implementation, Oli split it into 2 different view:
