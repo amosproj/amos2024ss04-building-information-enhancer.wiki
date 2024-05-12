@@ -78,11 +78,11 @@ For beginning of the implementation, Oli split it into 2 different view:
 **To-Do**
 1.
 
-# FE refinement 3.05
+# FE refinement 8.05
 **Goal:** Create and assign ticket for Sprint 2 for frontend vertical
 **Participants:** Tanja, Emil, Celine and Lucas
 
-**What we will need to implement (UI perspective)
+**What we will need to implement (UI perspective)**
 1. Basic layout 
    a. Header
    b. Left-side (multimap)
