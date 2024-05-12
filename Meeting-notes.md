@@ -1,11 +1,36 @@
 # Kick-Off meeting with industry partner 16.04
+**Goal:**
+**Participants:**
+
+**Keep in mind**
+*
+
+**To-Do**
+1. 
 
 # 1. Team meeting 17.04
+**Goal:**
+**Participants:**
+
+**Keep in mind**
+*
+
+**To-Do**
+1. 
 
 # 2. Team meeting 24.04
+**Goal:**
+**Participants:**
+
+**Keep in mind**
+*
+
+**To-Do**
+1. 
 
 # All-Hands meeting 3.05
 **Goal:**
+**Participants:**
 
 # FE refinement 3.05
 **Goal:** Discuss FE concepts based on previously created requirements: (https://docs.google.com/document/d/1Y8mXNuit3eA8AI3zsE1gk8xR9Givt_Uvndifn5rclHE/edit#heading=h.nyheprkbuwq0)
@@ -44,5 +69,13 @@ For beginning of the implementation, Oli split it into 2 different view:
 <img width="654" alt="image" src="https://github.com/amosproj/amos2024ss04-building-information-enhancer/assets/46463790/34ba2b27-9d0f-454f-9937-5591f7ea40c5">
 
 # 3. Team meeting 8.05
+**Goal:**
+**Participants:**
 
-# 
+**Keep in mind**
+*
+
+**To-Do**
+1.
+
+# 4. Team meeting 15.05
