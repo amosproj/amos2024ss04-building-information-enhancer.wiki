@@ -11,9 +11,11 @@
 **Participants:** Oli, Celine, Lucas, Emil
 
 **FE team concept**
+
 <img width="631" alt="image" src="https://github.com/amosproj/amos2024ss04-building-information-enhancer/assets/46463790/4d003ca1-441a-42b7-91c5-b5fbff2b9553">
 
 **PO concept**
+
 <img width="595" alt="image" src="https://github.com/amosproj/amos2024ss04-building-information-enhancer/assets/46463790/0dab70f5-03eb-47e5-83d0-3eb4c97c6ed9">
 
 **Keep in mind**
