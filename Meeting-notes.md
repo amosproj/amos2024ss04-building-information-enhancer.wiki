@@ -24,6 +24,7 @@
 * 3D view constraints
 
 **To-Do**
+
 [ ] Clarify scope with IP
 [ ] Clarify priority with IP
 [ ] Simplify FE concept for presenting, getting started, prioritizing
