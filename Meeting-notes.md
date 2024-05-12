@@ -2,7 +2,7 @@
 **Goal:**
 **Participants:**
 
-**Keep in mind**
+**Keep in mind:**
 *
 
 **To-Do**
@@ -12,7 +12,7 @@
 **Goal:**
 **Participants:**
 
-**Keep in mind**
+**Keep in mind:**
 *
 
 **To-Do**
@@ -22,7 +22,7 @@
 **Goal:**
 **Participants:**
 
-**Keep in mind**
+**Keep in mind:**
 *
 
 **To-Do**
@@ -100,7 +100,7 @@ For beginning of the implementation, Oli split it into 2 different view:
    c. KeyValues Component (x3)
       i. Hover effect - popup component - question about loading specific dataset
 
-**Keep in mind**
+**Keep in mind:**
 * Check integration for material ui (add as a subtask to multimap)
 * The task “Popup Map Selection” P2 2 (Lucas) is going to the future sprint
 
@@ -109,3 +109,8 @@ For beginning of the implementation, Oli split it into 2 different view:
 2. PO will create tickets for future sprints
 
 # 4. Team meeting 15.05
+**Goal:**
+**Participants:**
+
+**Keep in mind:**
+*
