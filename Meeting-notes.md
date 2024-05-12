@@ -7,8 +7,8 @@
 # All-Hands meeting 3.05
 
 # FE refinement 3.05
-## Goal: Discuss FE concepts based on previously created requirements: (https://docs.google.com/document/d/1Y8mXNuit3eA8AI3zsE1gk8xR9Givt_Uvndifn5rclHE/edit#heading=h.nyheprkbuwq0)
-## Participants: Oli, Celine, Lucas, Emil
+**Goal:** Discuss FE concepts based on previously created requirements: (https://docs.google.com/document/d/1Y8mXNuit3eA8AI3zsE1gk8xR9Givt_Uvndifn5rclHE/edit#heading=h.nyheprkbuwq0)
+**Participants:** Oli, Celine, Lucas, Emil
 
 ## FE team concept
 <img width="631" alt="image" src="https://github.com/amosproj/amos2024ss04-building-information-enhancer/assets/46463790/4d003ca1-441a-42b7-91c5-b5fbff2b9553">
