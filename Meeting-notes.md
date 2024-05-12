@@ -37,6 +37,7 @@ This should be the basis of what will be implemented in the upcoming sprint(s), 
 <img width="612" alt="image" src="https://github.com/amosproj/amos2024ss04-building-information-enhancer/assets/46463790/7cc1d2d9-f81a-43cd-8559-67d6060a4341">
 
 **Draft for presenting to IP** 
+
 For beginning of the implementation, Oli split it into 2 different view:
 
 <img width="654" alt="image" src="https://github.com/amosproj/amos2024ss04-building-information-enhancer/assets/46463790/34ba2b27-9d0f-454f-9937-5591f7ea40c5">
