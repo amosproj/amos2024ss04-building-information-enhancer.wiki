@@ -36,6 +36,8 @@ This should be the basis of what will be implemented in the upcoming sprint(s), 
 
 For beginning of the implementation, Oli split it into 2 different view:
 
+**Draft for presenting to IP** 
+
 <img width="2" alt="image" src="https://github.com/amosproj/amos2024ss04-building-information-enhancer/assets/46463790/31de5d3f-5e5d-4dad-b83c-94565c0327e4">
 
 # 3. Team meeting 8.05
