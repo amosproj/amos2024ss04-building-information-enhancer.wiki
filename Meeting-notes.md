@@ -110,6 +110,7 @@ For beginning of the implementation, Oli split it into 2 different view:
 
 # BE meeting 13.05
 **Goal:** Align with each other updates for current tickets
+
 **Participants:** Tanja, Leon, Nicolas, Ahsan
 
 **Content:** 
