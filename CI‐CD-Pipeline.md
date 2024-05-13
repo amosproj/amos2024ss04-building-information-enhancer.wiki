@@ -31,7 +31,7 @@ Additionally, the Release Manager creates a new `release-candidate` tag, automat
 
 ## 💻 Production Release
 
-Similarly, when a new `sprint-xx-release` tag is created, the production system located at the `main` branch is updated, running appropriate workflow. Again, the `main` branch is restricted to only accepting pull requests, including the need for all passed actions and at least a single peer review. The production system can be viewed [here](http://prod.amos.b-ci.de/).
+The production system is located at the `main` branch. Similarly to the release candidate, when a new `sprint-xx-release` tag is created updated, an appropriate workflow is called and the changes are deployed to the production server. Again, the `main` branch is restricted to only accepting pull requests, including the need for all passed actions and at least a single peer review. The production system can be viewed [here](http://prod.amos.b-ci.de/).
 
 
 
