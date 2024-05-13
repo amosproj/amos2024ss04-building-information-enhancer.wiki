@@ -108,7 +108,7 @@ For beginning of the implementation, Oli split it into 2 different view:
 1. PO will create tickets on the feature board and assign them to team members 
 2. PO will create tickets for future sprints
 
-# BE Meeting 13.05
+# BE meeting 13.05
 **Goal:** Align with each other updates for current tickets
 **Participants:** Tanja, Leon, Nicolas, Ahsan
 
