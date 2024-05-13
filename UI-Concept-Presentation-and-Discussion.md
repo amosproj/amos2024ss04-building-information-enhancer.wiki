@@ -9,14 +9,9 @@
 ### Time
 15:00 – 16:40
 
-## Content
-Celine and Lucas presented the (refined) UI Frontend and we discussed various aspects like:
-* Search functionality
-* Map Visualization
-* Synchronisation Issues between different map views
-* Pinning Mechanics
 
-We discussed every requirement that Oli created in an initial Requirement list and expanded on it. 
+
+
 
 
 Refined UI Frontend:
