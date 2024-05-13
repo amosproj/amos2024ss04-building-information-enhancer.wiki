@@ -1,6 +1,6 @@
 # Set up Visual studio to take a path as argument in debug mode
 
-To make the import of a .yaml file work when starting the application from inside Visual Studio you need to set it up in the properties.
+To make the import of a `.yaml` file work when starting the application from inside Visual Studio you need to set it up in the properties.
 
 1. right click on the solution -> properties.
 2. go to Debug
