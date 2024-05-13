@@ -11,7 +11,7 @@ We had a meeting with the goal of creating a concept for the frontend. We starte
 
 <img width="661" alt="Bildschirmfoto 2024-04-30 um 13 04 06" src="https://github.com/amosproj/amos2024ss04-building-information-enhancer/assets/58625805/6bc6d208-0f0b-4739-80fe-9dd0a8215bf3">
 
-**Plans**
+**To-Do**
 * Lucas: refinement of the UI
 * Celine: Documentation
 
