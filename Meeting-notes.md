@@ -114,7 +114,9 @@ For beginning of the implementation, Oli split it into 2 different view:
 
 **Content:** 
 **Nicolas:** CSV parser is done, but he had some questions. What does he need to deliver to the YAML parser (having the data as an argument) and what to send to the database (the resulting String or SQL query). Which columns do we need for the YAML parser? String as a key and Object as a parameter.
+
 **Leon:** The YAML parser is not yet started, it will be started today in the afternoon. Proposal: function iterator, do it lazily to reduce some storage. For the database, he proposed: for the CSV parser to have a function ReadHeader and GetNextLine function (gets a next row) and then this is a dictionary with header names as values.
+
 **Ahsan:** Ahsan's proposal: better not to consume data as each row, but dump all data at once. For the database, he wants to have a list of objects where each object contains each row (to have a custom class for each CSV).
 
 **Keep in mind:**
