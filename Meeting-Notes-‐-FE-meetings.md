@@ -2,6 +2,15 @@
 **Goal:** Discuss FE concepts based on previously created requirements: (https://docs.google.com/document/d/1Y8mXNuit3eA8AI3zsE1gk8xR9Givt_Uvndifn5rclHE/edit#heading=h.nyheprkbuwq0)
 **Participants:** Oli, Celine, Lucas, Emil
 
+**Content**
+Celine and Lucas presented the (refined) UI Frontend and we discussed various aspects like:
+* Search functionality
+* Map Visualization
+* Synchronisation Issues between different map views
+* Pinning Mechanics
+
+We discussed every requirement that Oli created in an initial Requirement list and expanded on it. 
+
 **FE team concept**
 
 <img width="631" alt="image" src="https://github.com/amosproj/amos2024ss04-building-information-enhancer/assets/46463790/4d003ca1-441a-42b7-91c5-b5fbff2b9553">
