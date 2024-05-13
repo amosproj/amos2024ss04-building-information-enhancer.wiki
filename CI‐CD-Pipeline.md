@@ -21,7 +21,7 @@ We are taking full advantage of the following GitHub Actions workflows:
 
 ## 🚀 Automatic Deployment
 
-For the deployment of our service (both production and testing), we are using Ubuntu VMs hosted by the [Hetzner](https://www.hetzner.com/de/) provider. When a deploy action is started, all Docker Images are built and published to the `ghcr.io` container images repository of the `amosproj/amos2024ss04-building-information-enhancer` repository. Then, an SSH connection is made, and the appropriate server pulls and deploys the newest container images using the Docker Compose file. The servers are restricted to only allow incoming connections for HTTP, HTTPS, and SSH protocols.
+For the deployment of our service (both production and testing), we are using Ubuntu VMs hosted by the [Hetzner](https://www.hetzner.com/de/) provider. When a deploy action is started, all Docker Images are built and published to the `ghcr.io` container images repository of the `amosproj/amos2024ss04-building-information-enhancer` project. Then, an SSH connection is made, and the appropriate server pulls and deploys the newest container images using the Docker Compose file. The servers are restricted to only allow incoming connections for HTTP, HTTPS, and SSH protocols.
 
 ## 🧹 Sprint Release Candidate
 
@@ -31,7 +31,7 @@ Additionally, the Release Manager creates a new `release-candidate` tag, automat
 
 ## 💻 Production Release
 
-The production system is located at the `main` branch. Similarly to the release candidate, when a new `sprint-xx-release` tag is created updated, an appropriate workflow is called and the changes are deployed to the production server. Again, the `main` branch is restricted to only accepting pull requests, including the need for all passed actions and at least a single peer review. The production system can be viewed [here](http://prod.amos.b-ci.de/).
+The production system is located in the `main` branch. Similarly to the release candidate, when a new `sprint-xx-release` tag is created, an appropriate workflow is called and the newest code is deployed to the production server. Again, the `main` branch is restricted to only accepting pull requests, including the need for all passed actions and at least a single peer review. The production system can be viewed [here](http://prod.amos.b-ci.de/).
 
 
 
