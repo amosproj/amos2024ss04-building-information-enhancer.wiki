@@ -19,22 +19,34 @@ Welcome to the `Building Information Enhancer` project wiki! Here you can find a
 ## Technology Stack
 ## Backend
 `C#` - backend programming language
+
 `.NET` - backend framework 
+
 `SQL` database - main database to use, with other databases possible in the future, such as MongoDB and others.
 
 ## Frontend
 `Typescript` - frontend programming language
+
 `React` - frontend framework
+
 `Vite` -  build tool for faster and leaner development experience for modern web projects 
+
 `Nginx` (soon to be changed to Apache HTTP Server) - web server for serving frontend files
+
 `Material UI` - components library for easier development of frontend
 
 ## DevOps (CI/CD Pipeline)
 `Docker` - deployment of both frontend and backend as containers
+
 `Docker Compose` - management of multiple Docker images
+
 `GitHub Actions` - CI/CD automatic functions on push/pull requests
+
 `Eslint` - frontend linting
+
 `Backend linting` - TBD
+
 Unit tests - frontend & backend TBD
+
 Hetzner Hosting Ubuntu Servers - test and production environments
 
