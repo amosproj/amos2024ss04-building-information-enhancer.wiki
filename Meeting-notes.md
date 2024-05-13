@@ -125,6 +125,7 @@ For beginning of the implementation, Oli split it into 2 different view:
 * Assumptions: db lost connection is not that common, processing of huge data is preferred over speed of delivering data.
 * Pair programming is preferred, let's try to push more pair programming.
 * We don't want to have separate db for each CSV file
+* Decision to merge all branches in the evening of 13. May
 
 # 4. Team meeting 15.05
 **Goal:**
