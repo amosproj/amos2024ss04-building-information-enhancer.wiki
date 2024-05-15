@@ -1,4 +1,16 @@
-Welcome to the amos2024ss04-building-information-enhancer wiki!
+# How to build the Backend
+
+## Deployment
+
+- when running the main command `npm run deploy` the Backend api container is build and deployed.
+- to deploy the [[Data Pipeline]] navigate to the `/backend` directory and run `docker compose up -d` to start the docker containers for the datapipeline project and the database.
+
+## Development
+
+- Do develop both the [[Data Pipeline]] and the Backend Api you need Visual Studio installed. The solutions can be built and tested from within Visual Studio.
+- Please look at the Configuration details given in [[Data Pipeline]] to be able to run the Datapipeline Project.
+
+# Backend Architecture overview
 
 The infrastructure of the backend is split into four components:
 -	API Project
