@@ -19,3 +19,5 @@
 * We don't want to have separate db for each CSV file
 * Decision to merge all branches in the evening of 13. May
 * Update Emil about updating all docker files in the main docker-compose (because Ahsan will create a db docker file presumably in the next Sprint and the database will be accessible after that)
+
+https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Test-for-another-meeting-note
