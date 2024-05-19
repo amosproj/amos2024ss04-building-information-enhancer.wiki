@@ -35,6 +35,39 @@ To make the import of a `.yaml` file work when starting the application from ins
 3. click "open debug launch profiles UI"
 4. set the arguments as `test.yaml` (or another yaml file) and the working directory as the `/yaml` directory in the projects directory.
 
+# To Install and set up SQL Server locally
+
+ - Download sql server developer version from [here](https://www.microsoft.com/en-us/sql-server/sql-server-downloads)
+ - Then install sql server
+ - After that download and install SQL Server Management Studio (SSMS) from [here](https://aka.ms/ssmsfullsetup)
+ - Now you will be able to use sql server from SSMS.
+ - In SSMS left click on db server then go to properties -> Security. Then in server authentication, select sql server and Windows authentication mode.
+ - Then restart the sql server.
+ - First create DB using below command:
+
+>     IF EXISTS(select 1 from sys.databases where [name]='BIEDB')
+>                    DROP DATABASE [BIEDB]
+>     
+>     GO
+>     USE [master]
+>     CREATE DATABASE [BIEDB]
+>     GO
+>     
+>     USE [BIEDB]
+>     GO
+
+
+
+ - Now create user by following below step:
+    1. In SSMS navigate to Security
+    1. Then enter Login name
+    1. Then select sql server authentication and enter password
+    1. Then in User Mapping select db you created and also select db_owner
+
+ - After the user is created, you need to give it permissions for that follow the below steps
+    1. You to go into Database properties
+    1. Then in to permissions 
+    1. Then provide relevant permissions like create table and insert.
 
 # To establish DB Connection
 
