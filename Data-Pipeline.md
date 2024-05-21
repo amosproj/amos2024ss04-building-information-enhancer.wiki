@@ -88,3 +88,13 @@ To establish connection with SQL server you need to pass follow environment vari
 
 *  On server you can pass these parameter to DataPipeline service as environment variables in docker compose file.
  
+# Csv-Importer documentation
+
+The csv-importer is used to read the data from a given csv-file and prepares it for storage in the database. The path to the csv-file and other arguments are give via the yaml-file.
+
+The csv-Importer can work with local csv-files (given as a file path) or remote csv-files (given has http-links).
+
+The filtering process inside of the csv-importer includes:
+*	Removing empty rows
+*	Removing columns not mentioned in the yaml-file
+*	Removing rows where fields, that are market not empty in the yaml-file, are empty.
