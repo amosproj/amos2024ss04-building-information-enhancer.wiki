@@ -89,3 +89,15 @@ For beginning of the implementation, Oli split it into 2 different view:
 **To-Do**
 1. PO will create tickets on the feature board and assign them to team members 
 2. PO will create tickets for future sprints
+
+# FE refinement 27.05
+**Participants:** Lucas, Oli
+
+**Goal**
+Frontend working state idea, and sprint preperation
+
+**Content**
+* Discuss satellite image integration done by lucas: only few free available sources, insufficient quality. -> use dop40 available from opengeodata bavaria
+* Sprint preparation meeting: talk about state of the art for front end, scope of product and next steps
+* Design decisons: Change map marker, implenment border for germany, "ignore" other countries besides germany in visualization, use phosphor markers
+
