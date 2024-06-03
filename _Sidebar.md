@@ -1,3 +1,4 @@
+* [Home][home]
 * [Team meetings][home]
     * [Team meetings][home]
 * [Frontend meetings][frontend]
