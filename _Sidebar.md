@@ -12,7 +12,7 @@
     * [Sprint release candidate][sprint_release_candidate]
 * Meeting notes
     * Team meetings
-           * [API endpoints discussion][api_endpoints_discussion]
+         * [API endpoints discussion][api_endpoints_discussion]
     * Frontend meetings
            *
     * Backend meetings
