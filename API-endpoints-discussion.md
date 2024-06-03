@@ -1,4 +1,3 @@
-# API endpoints discussion
 **Goal:** Review and define the necessary API endpoints for the project, focusing on data delivery mechanisms and database management to support application functionality.
 **Participants:** Lucas, Leon, Celine, Ahsan, Emil, Tanja, Nicolas
 
