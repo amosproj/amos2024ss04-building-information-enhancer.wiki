@@ -1,4 +1,4 @@
-# Test sidebar
+## Meeting notes
 * [Home][home]
 * [Frontend decisions][frontend]
 * [Frontend architecture][frontend_architecture]
