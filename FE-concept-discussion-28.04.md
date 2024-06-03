@@ -1,4 +1,3 @@
-# FE concept discussion 28.04
 **Participants:** Celine, Lucas
 
 **Content**
