@@ -1,4 +1,3 @@
-**Meeting notes**
 * [Team meetings][home]
     * [Team meetings][home]
 * [Frontend meetings][frontend]
