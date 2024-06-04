@@ -1,6 +1,7 @@
 The datapipeline is a CLI application. It is used to insert a dataset into the database.
 
 currently it can handle the following filetypes: .csv, shape
+
 A datasource is described using a yaml file.
 
 execution:
