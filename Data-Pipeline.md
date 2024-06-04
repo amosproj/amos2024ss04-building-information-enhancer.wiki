@@ -9,13 +9,21 @@
 source:
   # link | filepath
   type: URL
+  # filepath or URL pointing to the file.
   location: https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Downloads/DE/Sachgebiete/Energie/Unternehmen_Institutionen/E_Mobilitaet/Ladesaeulenregister.csv
+  # the format of the data. Options: CSV, SHAPE
+  # SHAPE expects .zip file.
+  data_format:
 options:
   # skip lines at the beginning
   skip_lines: 0
   # discard any rows that have null values
   discard_null_rows: false
+  # how to deal with existing table. Options: ignore, replace, skip (default).
+  if_table_exists: replace
+# the name of the table in the database
 table_name: EV_charging_stations
+# the delimiter used for CSV datatype.
 delimiter: ";"
 table_cols:
   - name: Betreiber
