@@ -12,7 +12,7 @@ DataPipeline datasource.yaml
 
 # Example Yaml file:
 
-```
+```yaml
 # describe the source
 source:
   # link | filepath
