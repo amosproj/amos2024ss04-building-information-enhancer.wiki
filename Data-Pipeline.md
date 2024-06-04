@@ -21,7 +21,7 @@ source:
   location: https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Downloads/DE/Sachgebiete/Energie/Unternehmen_Institutionen/E_Mobilitaet/Ladesaeulenregister.csv
   # the format of the data. Options: CSV, SHAPE
   # SHAPE expects .zip file.
-  data_format:
+  data_format: CSV
 options:
   # skip lines at the beginning
   skip_lines: 0
