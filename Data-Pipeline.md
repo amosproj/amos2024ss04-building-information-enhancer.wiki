@@ -28,10 +28,12 @@ delimiter: ";"
 table_cols:
   - name: Betreiber
     name_in_table: operator
-    type: string
+    # if this is true, will discard any row that has this column as null. defaults to false.
+    is_not_nullable: true
   - name: Bundesland
     name_in_table: state
-    type: string
+    # the sql type of this column. defaults to VARCHAR(500)
+    type: INT
 ```
 
 # Set up Visual studio to take a path as argument in debug mode
