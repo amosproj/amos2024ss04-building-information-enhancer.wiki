@@ -10,8 +10,11 @@ Welcome to the `Building Information Enhancer` project wiki! Here you can find a
 
 ### Quick Links
   - [System Architecture](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/System-Architecture) - The main architecture of the system, including all its components, communication between them, and a list of available API endpoints.
-    - [Frontend](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Frontend) - A detailed description of the frontend.
-    - [Backend](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Backend) - A detailed description of the backend.
+    - [Frontend](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/System-Architecture#-frontend) - A detailed description of the frontend.
+    - [API Gateway](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/System-Architecture#%EF%B8%8F-api-gateway) - A detailed description of the API gateway, used for communication with the Frontend.
+    - [Metadata Database](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/System-Architecture#-metadata-database) - A detailed description of our metadata database, used for storing information about available datasets.
+    - [API Composer](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/System-Architecture#-api-composer) - A detailed description of the API Composer, used to query DBs and aggregate data between datasets.
+    - [Geospatial Databases](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/System-Architecture#-api-composer) - A detailed description of the main databases used for storing the datasets.
     - [Data Pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Data-Pipeline) - A detailed description of our data pipeline, used to ingest datasets into the DB.
   - [CI-CD Pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/CI%E2%80%90CD-Pipeline) - The description and the diagram of the CI-CD pipeline of the project.
   - [Meeting notes](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Meeting-notes) - An archive of our meeting notes from our team meetings.
