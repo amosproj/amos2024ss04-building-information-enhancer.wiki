@@ -1,7 +1,6 @@
 * [Home](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki)
 * [System Architecture](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/System-Architecture)
   * [Data pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Data-Pipeline)
-  * [Microsoft SQL geospatial features](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Microsoft-SQL-Server-Geospatial-Features)
 * [CI-CD pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/CI%E2%80%90CD-Pipeline)
 * [Meeting Notes](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Meeting-notes)
 * [Design Documents Archive](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Design-Documents-Archive)
