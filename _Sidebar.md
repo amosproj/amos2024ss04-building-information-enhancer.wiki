@@ -1,11 +1,7 @@
 * [Home][home]
-    * [Runtime components diagram][runtime_components_diagram]
-    * [Code Components Diagram][code_components_diagram]
-    * [Technology Stack][technology_stack]
-* [Frontend][frontend_architecture]
-    * [Frontend discussion][frontend_decisions]
-    * [Frontend Api requirements][frontend_api_requirements]
-* [Backend][backend_architecture]
+* [System Architecture](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/System-Architecture)
+  * [Frontend][frontend_architecture]
+  * [Backend][backend_architecture]
     * [Data pipeline][data_pipeline]
     * [Microsoft SQL geospatial features][mirosoft_sql_geospatial]
 * [CI/CD pipeline][ci_cd_pipeline]
@@ -19,8 +15,6 @@
 [technology_stack]: https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki#technology-stack
 
 [frontend_architecture]: https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Frontend-Architecture
-[frontend_decisions]: https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Frontend-Decisions
-[frontend_api_requirements]: https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Frontend-Api-Requirements---Start-Scenario
 
 [backend_architecture]: https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Backend-Architecture
 [data_pipeline]: https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Data-Pipeline
