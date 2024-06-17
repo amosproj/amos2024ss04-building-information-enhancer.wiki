@@ -14,6 +14,7 @@ Welcome to the `Building Information Enhancer` project wiki! Here you can find a
     - [Backend](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Backend) - A detailed description of the backend.
   - [CI-CD Pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/CI%E2%80%90CD-Pipeline) - The description and the diagram of the CI-CD pipeline of the project.
   - [Meeting notes](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Meeting-notes) - An archive of our meeting notes from our team meetings.
+  - [Design Documents Archive](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Design-Documents-Archive) - An archive of our outdated design documents.
 
 ## Technology Stack
 A short description of the main technologies we use for the project. For a more detailed list, read our [Software Bill of Material](https://drive.google.com/file/d/1CPA89OGH_Cr0poRdWhUKLSSHlUuKb8Fm/view).
