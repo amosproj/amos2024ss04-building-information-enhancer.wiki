@@ -10,16 +10,7 @@
     * [Microsoft SQL geospatial features][mirosoft_sql_geospatial]
 * [CI/CD pipeline][ci_cd_pipeline]
     * [Sprint release candidate][sprint_release_candidate]
-* Meeting notes
-    * Team meetings
-         * [API endpoints discussion][api_endpoints_discussion]
-    * Frontend meetings
-         * [FE concept discussion 28/04][fe_meeting_28_04]
-         * [FE refinement 3/05][fe_refinement_3_05]
-         * [FE refinement 8/05][fe_refinement_8_05]
-         * [FE refinement 27/05][fe_refinement_27_05]
-    * Backend meetings
-         * [BE meeting 13/05][be_meeting_13_05]
+* [Meeting notes](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Meeting-notes)
 
 [home]: https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki
 [runtime_components_diagram]: https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki#runtime-components-diagram
