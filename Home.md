@@ -1,52 +1,38 @@
-<img src="https://github.com/amosproj/amos2024ss04-building-information-enhancer/blob/main/Deliverables/sprint-01/team-logo.png?raw=true" width="300" alt="Code.ing Group Logo">
+<div align="center">
+  <div align="center" style="background-color:#0d1117; padding-bottom: 20px; border-radius:10px">
+    <img src="https://github.com/amosproj/amos2024ss04-building-information-enhancer/blob/main/Deliverables/sprint-01/team-logo.png?raw=true" width="400" alt="Code.ing Group Logo">
+    </br>
+  </div>
+  <h1 style="padding:15px;border-bottom: 0;">Building Information Enhancer (AMOS SS 2024)</h1>
+</div>
 
-***
+Welcome to the `Building Information Enhancer` project wiki! Here you can find all the relevant information about the project's architecture and its APIs. To read more about a specific topic, browse the sidebar or use the quick links below. 
 
-Welcome to the `Building Information Enhancer` project wiki! Here you can find all the relevant information about the project's architecture and APIs. To read more about a specific topic, click one of the links below:
-
-### System Architecture
-  - [Frontend Architecture](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Frontend-Architecture)
-  - [Backend Architecture](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Backend-Architecture)
-  - [CI/CD Pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/CI%E2%80%90CD-Pipeline)
-
-### Runtime Components Diagram
-<img width="749" alt="image" src="https://github.com/amosproj/amos2024ss04-building-information-enhancer/assets/46463790/07741b69-187b-46c1-9883-bff5811465c7">
-
-## Code Components Diagram
-<img width="648" alt="image" src="https://github.com/amosproj/amos2024ss04-building-information-enhancer/assets/46463790/30e1958a-2319-49cc-8d52-eb828bf73e38">
-
+### Quick Links
+  - [System Architecture](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/System-Architecture) - The main architecture of the system, including all its components, communication between them, and a list of available API endpoints.
+    - [Frontend](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Frontend) - A detailed description of the frontend.
+    - [Backend](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Backend) - A detailed description of the backend.
+  - [CI-CD Pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/CI%E2%80%90CD-Pipeline) - The description and the diagram of the CI-CD pipeline of the project.
+  - [Meeting notes](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Meeting-notes) - An archive of our meeting notes from our team meetings.
 
 ## Technology Stack
-## Backend
-`C#` - backend programming language
+A short description of the main technologies we use for the project. For a more detailed list, read our [Software Bill of Material](https://drive.google.com/file/d/1CPA89OGH_Cr0poRdWhUKLSSHlUuKb8Fm/view).
 
-`.NET` - backend framework 
-
-`SQL` database - main database to use, with other databases possible in the future, such as MongoDB and others.
-
-## Frontend
-`Typescript` - frontend programming language
-
-`React` - frontend framework
-
-`Vite` -  build tool for faster and leaner development experience for modern web projects 
-
-`Nginx` (soon to be changed to Apache HTTP Server) - web server for serving frontend files
-
-`Material UI` - components library for easier development of frontend
-
-## DevOps (CI/CD Pipeline)
-`Docker` - deployment of both frontend and backend as containers
-
-`Docker Compose` - management of multiple Docker images
-
-`GitHub Actions` - CI/CD automatic functions on push/pull requests
-
-`Eslint` - frontend linting
-
-`Backend linting` - TBD
-
-Unit tests - frontend & backend TBD
-
-Hetzner Hosting Ubuntu Servers - test and production environments
+- Backend
+  - `C#` - backend programming language
+  - `.NET` - backend framework 
+  - `SQL` database - main database to use, with other databases possible in the future, such as MongoDB and others.
+- Frontend
+  - `Typescript` - frontend programming language
+  - `React` - frontend framework
+  - `Vite` -  build tool for faster and leaner development experience for modern web projects 
+  - `Apache HTTP Server` - web server for serving frontend files
+  - `Material UI` - components library for easier development of frontend
+- DevOps (CI/CD Pipeline)
+  - `Docker` - deployment of both frontend and backend as containers
+  - `Docker Compose` - management of multiple Docker images
+  - `GitHub Actions` - CI/CD automatic functions on push/pull requests
+  - `Eslint` - frontend linting
+  - `Backend Unit Tests & linting` Dotnet 
+  - Hetzner Hosting Ubuntu Servers - test and production environments
 
