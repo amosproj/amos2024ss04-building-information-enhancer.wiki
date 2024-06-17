@@ -36,5 +36,5 @@ A short description of the main technologies we use for the project. For a more 
   - `GitHub Actions` - CI/CD automatic functions on push/pull requests
   - `Eslint` - frontend linting
   - `Backend Unit Tests & linting` Dotnet 
-  - Hetzner Hosting Ubuntu Servers - test and production environments
+  - `Hetzner Hosting` - Ubuntu servers for test and production environments
 
