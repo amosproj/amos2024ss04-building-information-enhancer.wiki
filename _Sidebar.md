@@ -4,7 +4,7 @@
   * [Backend][backend_architecture]
     * [Data pipeline][data_pipeline]
     * [Microsoft SQL geospatial features][mirosoft_sql_geospatial]
-* [CI/CD pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/CI%E2%80%90CD-Pipeline)
+* [CI-CD pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/CI%E2%80%90CD-Pipeline)
 * [Meeting Notes](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Meeting-notes)
 * [Design Documents Archive](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Design-Documents-Archive)
 
