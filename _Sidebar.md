@@ -1,20 +1,9 @@
-* [Home][home]
+* [Home](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki)
 * [System Architecture](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/System-Architecture)
-  * [Frontend][frontend_architecture]
-  * [Backend][backend_architecture]
-    * [Data pipeline][data_pipeline]
-    * [Microsoft SQL geospatial features][mirosoft_sql_geospatial]
+  * [Frontend](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Frontend)
+  * [Backend](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Backend)
+    * [Data pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Data-Pipeline)
+    * [Microsoft SQL geospatial features](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Microsoft-SQL-Server-Geospatial-Features)
 * [CI-CD pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/CI%E2%80%90CD-Pipeline)
 * [Meeting Notes](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Meeting-notes)
 * [Design Documents Archive](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Design-Documents-Archive)
-
-[home]: https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki
-[runtime_components_diagram]: https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki#runtime-components-diagram
-[code_components_diagram]: https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki#code-components-diagram
-[technology_stack]: https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki#technology-stack
-
-[frontend_architecture]: https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Frontend-Architecture
-
-[backend_architecture]: https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Backend-Architecture
-[data_pipeline]: https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Data-Pipeline
-[mirosoft_sql_geospatial]: https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Microsoft-SQL-Server-Geospatial-Features
