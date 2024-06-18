@@ -2,7 +2,7 @@
 
 The overall architecture of our system can be seen in the diagram below, with a detailed description of individual components below the diagram.
 
-![Reworked_BE_Architecture drawio](https://github.com/amosproj/amos2024ss04-building-information-enhancer/assets/9498156/aa540414-addb-41d9-9f25-36d7aefb5740)
+![Reworked_BE_Architecture](https://github.com/amosproj/amos2024ss04-building-information-enhancer/assets/9498156/f7547fc6-7849-49df-b874-ada9eb90aabf)
 
 ## 💻 Frontend
 
