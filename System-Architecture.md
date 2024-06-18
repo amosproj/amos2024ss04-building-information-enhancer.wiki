@@ -1,24 +1,30 @@
 ## ⛓️ System Architecture
 
+Our `Building Information Enhancer` tool is designed with a _micro-service_ architecture in mind, being both easily expandable and scalable. 
 The overall architecture of our system can be seen in the diagram below, with a detailed description of individual components below the diagram.
 
-![Reworked_BE_Architecture](https://github.com/amosproj/amos2024ss04-building-information-enhancer/assets/9498156/0035c101-c3fa-4a87-95ca-d464896d327e)
+![Reworked_BE_Architecture](https://github.com/amosproj/amos2024ss04-building-information-enhancer/assets/9498156/9b655ee1-8c9a-48ee-a1d8-75d0bbf589e0)
 
 ## 💻 Frontend
+
+Our `React-based` frontend is designed to be minimalistic, functional, and easily exchangeable. With one of our key requirements focusing on the backend data lake, while still needing to present our work in a simple, readable fashion, we followed the principle of less is more. The frontend does not execute any data logic, it always fetches the data from the backend using HTTP Rest-API requests, thus can be easily exchanged for other designs, making both it and the backend fully _independent_ of each other and _agnostic_.
+
+Finally, to summarize, the communication between the frontend and the API Gateway happens through HTTP Rest-API requests with GeoJSON provided as a payload.
 
 ## ⛩️ API Gateway
 
 Following the principles of the API Gateway, it is the first and only backend component to which the Frontend container connects to. Our gateway provides all necessary API endpoints for accessing our backend micro-services, with its main function being HTTP Request routing and propagation of requests to appropriate backend services. We provide the following endpoints:
 
-- `getDatasetLists` - queries metadata database and provides a list of all available datasets that can be queried, including their name, ID, a short description, and the main menu icon. 
-- `getDatasetMetadata` - queries metadata database and requires a dataset ID to be passed. Returns the metadata of a specific dataset, including its map marker type, map icon, and minimum zoom level.
-- `getDatasetVieportData` - returns the data for a specified viewport window and the requested dataset. This endpoint corresponds to the viewport of the map window on the Frontend, with top-left and bottom-right coordinates of the map and the zoom level. Returns a list of datapoints in the `JSON FeatureCollection` format.
-- `getLocationData` - returns data corresponding to a specific location (coordinate or area), querying all available datasets in the spatial database.
-
-Lastly, the communication between the frontend and the API Gateway happens through REST HTTP Requests with GeoJSON as a payload.
- 
+- `\getDatasetLists` - for querying the metadata database and providing a list of all available datasets, including their name, ID, a short description, and the main menu icon. 
+- `\getDatasetMetadata` - for querying the metadata database with the dataset ID as a required parameter. Returns the metadata object of a specific dataset, including its map marker type, map icon, and minimum zoom level, and possibly other dataset-based values.
+- `\getDatasetVieportData` - returns the data for a specified viewport window and the requested dataset. This endpoint corresponds to the viewport of the map window on the frontend, including the top-left and bottom-right coordinates of the map and the zoom level. The request is propagated to the API Composer, which eeturns a list of data points in the `JSON FeatureCollection` format.
+- `\getLocationData` - returns data corresponding to a specific location (coordinate or area) selected on the frontend map. When called, it propagates the request to the API Composer, which queries all available datasets in the spatial database and aggregates their results.
 
 ## 📊 Metadata Database
+
+The metadata database is responsible for storing all the metadata regarding the available datasets, including their names, descriptions, minimum zoom level, icons, and possibly more. For our project, we are using the MongoDB docker image and deploying it as a separate container, with other services connecting to it through MongoDB Drivers (such as [MongoDB C# Driver](https://www.mongodb.com/docs/drivers/csharp/current/)). 
+
+The main purpose of the metadata database is to be able to provide all necessary dataset data for all micro-services, behaving similarly to a dataset _registry_. By separating this metadata into a database, we are able to support scaling the system, both in the number of micro-services and the supported geospatial databases.
 
 ## 📦 API Composer
 
