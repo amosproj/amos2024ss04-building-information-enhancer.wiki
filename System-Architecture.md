@@ -1,7 +1,6 @@
 ## ⛓️ System Architecture
 
-Our `Building Information Enhancer` tool is designed with a _micro-service_ architecture in mind, being both easily expandable and scalable. 
-The overall architecture of our system can be seen in the diagram below, with a detailed description of individual components below the diagram.
+Our `Building Information Enhancer` tool is designed with a _micro-service_ architecture in mind, being both easily expandable and scalable. Each of the services is deployed as separate `Docker` containers. The overall architecture of our system can be seen in the diagram below, with a detailed description of individual components below the diagram.
 
 ![Reworked_BE_Architecture](https://github.com/amosproj/amos2024ss04-building-information-enhancer/assets/9498156/9b655ee1-8c9a-48ee-a1d8-75d0bbf589e0)
 
@@ -28,7 +27,19 @@ The main purpose of the metadata database is to be able to provide all necessary
 
 ## 📦 API Composer
 
+The API Composer is the main service responsible for querying the geospatial databases and can be treated as a technical interface for accessing the data-lake. Written with _C#_, it connects to the geospatial databases to receive either a specific dataset (inside the provided viewport) or allows for querying and aggregation of results about a specific location from multiple databases and tables. API Composer was designed to hold the business layer logic of the product, including the implementations of:
+- Clustering mechanic,
+- Aggregation and querying of multiple datasets,
+- Translation between areas and coordinates lists,
+- Other calculations, such as distances, averages, medians, etc.
+
+Finally, after accessing the data, it translates the fetched data into an HTTP Rest-API response with a GeoJSON payload.  
+
 ## 🗺️ Geospatial Databases
+
+The data lake of our project, with its main and only function to store the diverse datasets available to be browsed by the users. Multiple geospatial databases are supported, each deployed as a separate service, and accessible using the API Composer service. Currently, only one geospatial SQL database is present and accessible.
+
+Specific datasets are injected into the corresponding database using the Data Pipeline tool described below.
 
 ## 🔌 Data Pipeline
 For more information about the Data Pipeline, visit a dedicated [Data Pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Data-Pipeline) page.
