@@ -10,6 +10,16 @@ execution:
 DataPipeline datasource.yaml
 ```
 
+**Options**:
+
+-b | --behaviour
+
+Behaviour when inserting into a database:
+- replace: drop existing table before inserting.
+- skip: do not insert when table already exists.
+- ignore: always try to insert regardles if table already exists or not.
+
+
 # Example Yaml file:
 
 ```yaml
