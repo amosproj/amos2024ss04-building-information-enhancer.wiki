@@ -29,7 +29,7 @@ For the deployment of our service (both production and testing), we are using Ub
 
 During each sprint development, new features are created on separate development branches and pull-requested to the `sprint-release` branch. This branch is restricted to only accepting pull requests, including the need for all passed actions and at least a single peer review. When a PR is merged into the `sprint-release` branch, the workflow for deployment into the test environments is run. This is done to minimize the surprises and test the software inside the Ubuntu servers, before the official releases.
 
-Additionally, the Release Manager creates a new `release-candidate` tag, automatically starting the aforementioned deploy workflow to the test environment. Therefore, the `sprint-release` branch contains the newest and latest changes to the product and can be viewed [here](http://test.amos.b-ci.de/) and is tagged as a `sprint-XX-release-candidate` each sprint. 
+Additionally, the Release Manager creates a new `release-candidate` tag, automatically starting the aforementioned deploy workflow to the test environment. Therefore, the `sprint-release` branch contains the newest and latest changes to the product and is tagged as a `sprint-XX-release-candidate` each sprint. The latest test environment can be viewed [here](http://test.amos.b-ci.de/).
 
 
 One downside of this setup is that when new changes are pushed to the `sprint-release` branch before the sprint-candidate is released, they can overwrite the tag and push the newest changes to the test environment. This was done by purpose in order to allow the software developers to test their newest changes inside the Ubuntu environment, without needing to re-run the CI-CD pipeline and tagging the candidate.
