@@ -3,8 +3,7 @@ The performance of the map view and the data view is limited by a few factors. T
 # Frontend
 The frontend queries for every pinned map the general content that is supposed to be shown. Performance issues arise here as a result of the rendering and the UpdateData Mechanic. 300 Polygons is already quite much and may already limit the usability.
 
-## General Strategies
-### Limiting Objects
+## General Strategy: Limiting/simplifying Objects
 The amount of obects is a limiting factor and we can reduce them with a few ideas:
 * Limit the number of objects from BE: Hardcoded Limit
 * Limit the size of the viewport: Bad Usability but may be needed - maybe only request for center-rectangle
