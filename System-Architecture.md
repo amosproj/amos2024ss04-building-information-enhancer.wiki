@@ -25,6 +25,8 @@ The metadata database is responsible for storing all the metadata regarding the 
 
 The main purpose of the metadata database is to be able to provide all necessary dataset data for all micro-services, behaving similarly to a dataset _registry_. By separating this metadata into a database, we are able to support scaling the system, both in the number of micro-services and the supported geospatial databases.
 
+[How the metadata database is used](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/How-the-metadata-database-is-used)
+
 ## 📦 API Composer
 
 The API Composer is the main service responsible for querying the geospatial databases and can be treated as a technical interface for accessing the data-lake. Written with _C#_, it connects to the geospatial databases to receive either a specific dataset (inside the provided viewport) or allows for querying and aggregation of results about a specific location from multiple databases and tables. API Composer was designed to hold the business layer logic of the product, including the implementations of:
