@@ -42,3 +42,11 @@ How a request for objects in a bounding box from a dataset is handled:
 - first the metadata for that dataset is requested from the metadata database.
 - a `DatasetHandler` for the Type of the dataset is created. (`SHAPE`, `CSV`,...)
 - the `DatasetHandler` used the records listed in the metadatas `Tables` field to determine wich tables to querry and creates the needed return objects.
+
+# How to add new datasets
+
+To add a new dataset you have to manually add it in the file: `/backend/metadata-database/init-db.js`.
+
+The updating of the table data happens in the `MetadataDbHelper` class (`/backend/lib/BieMetadata/MetadataDbHelper.cs`).
+
+Depending on the type of the dataset it might require a new implementation of `IDatasetHandler` in the Api Composer.
