@@ -45,7 +45,7 @@ How a request for objects in a bounding box from a dataset is handled:
 
 # How to add new datasets
 
-To add a new dataset you have to manually add it in the file: `/backend/metadata-database/init-db.js`.
+To add a new dataset you have to manually add an object to the array in the file: `/backend/metadata-database/init-db.js`.
 
 The updating of the table data happens in the `MetadataDbHelper` class (`/backend/lib/BieMetadata/MetadataDbHelper.cs`) which is called from the datapipeline.
 
