@@ -1,26 +1,21 @@
-The datapipeline is a CLI application. It is used to insert a dataset into the database.
+## Information and usage 
+The data pipeline is a CLI application, used to insert a dataset into the database. Currently, it supports the following file types: `CSV`, `SHAPE`, and `CITYGML`. Each data source is described using a separate `.yaml` file but can point to the same dataset ID.
 
-currently it can handle the following filetypes: .csv, shape
-
-A datasource is described using a yaml file.
-
-execution:
-
+- **CLI execution**
 ```
 DataPipeline datasource.yaml
 ```
-
-**Options**:
+- **Options**:
 
 -b | --behaviour
 
-Behaviour when inserting into a database:
-- replace: drop existing table before inserting.
-- skip: do not insert when table already exists.
-- ignore: always try to insert regardles if table already exists or not.
+Behavior when inserting into a database:
+- `replace`: drop the existing table before inserting.
+- `skip`: do not insert when the table already exists.
+- `ignore`: always try to insert regardless if the table already exists or not.
 
 
-# Example Yaml file:
+## Example Yaml file:
 
 ```yaml
 # describe the source
@@ -54,24 +49,24 @@ table_cols:
     type: INT
 ```
 
-# Set up Visual studio to take a path as argument in debug mode
+## Setting up Visual Studio to take a path as an argument in debug mode
 
 To make the import of a `.yaml` file work when starting the application from inside Visual Studio you need to set it up in the properties.
 
-1. right click on the solution -> properties.
+1. Right-click on the solution -> properties.
 2. go to Debug
 3. click "open debug launch profiles UI"
 4. set the arguments as `test.yaml` (or another yaml file) and the working directory as the `/yaml` directory in the projects directory.
 
-# To Install and set up SQL Server locally
+## Installing and seting up SQL Server locally
 
- - Download sql server developer version from [here](https://www.microsoft.com/en-us/sql-server/sql-server-downloads)
- - Then install sql server
+ - Download SQL server developer version from [here](https://www.microsoft.com/en-us/sql-server/sql-server-downloads)
+ - Then install SQL server
  - After that download and install SQL Server Management Studio (SSMS) from [here](https://aka.ms/ssmsfullsetup)
- - Now you will be able to use sql server from SSMS.
+ - Now you will be able to use SQL server from SSMS.
  - In SSMS left click on db server then go to properties -> Security. Then in server authentication, select sql server and Windows authentication mode.
- - Then restart the sql server.
- - First create DB using below command:
+ - Then restart the SQL server.
+ - First, create DB using the below command:
 
 >     IF EXISTS(select 1 from sys.databases where [name]='BIEDB')
 >                    DROP DATABASE [BIEDB]
@@ -84,22 +79,20 @@ To make the import of a `.yaml` file work when starting the application from ins
 >     USE [BIEDB]
 >     GO
 
-
-
- - Now create user by following below step:
+ - Now create a user by following the steps below:
     1. In SSMS navigate to Security
     1. Then enter Login name
-    1. Then select sql server authentication and enter password
-    1. Then in User Mapping select db you created and also select db_owner
+    1. Then select SQL server authentication and enter the password
+    1. Then in User Mapping select the db you created and also select db_owner
 
- - After the user is created, you need to give it permissions for that follow the below steps
-    1. You to go into Database properties
-    1. Then in to permissions 
+ - After the user is created, necessary permissions need to be gave to it.
+    1. Go into Database properties
+    1. Then into permissions 
     1. Then provide relevant permissions like create table and insert.
 
-# To establish DB Connection
+## Establishing a DB Connection
 
-To establish connection with SQL server you need to pass follow environment variables:
+To establish a connection with SQL server you need to pass follow environment variables:
 >      - DB_NAME=BIEDB             // Specifies the name of the database.
 >      - DB_PASSWORD=MyPass@1234   // Specifies the password for the SQL Server user profile.
 >      - DB_SERVER=db              // Specifies the hostname or IP address of the SQL Server instance.
@@ -109,20 +102,20 @@ To establish connection with SQL server you need to pass follow environment vari
 
 
 *  For local use, you can pass environment variables by following these steps:
-      1. right click on the solution -> properties.
+      1. Right-click on the solution -> properties.
       2. go to Debug
       3. click "open debug launch profiles UI"
       4. then set the environment variables
 
-*  On server you can pass these parameter to DataPipeline service as environment variables in docker compose file.
+*  On the server you can pass these parameters to the DataPipeline service as environment variables in docker-compose file.
  
-# Csv-Importer documentation
+## Csv-Importer documentation
 
-The csv-importer is used to read the data from a given csv-file and prepares it for storage in the database. The path to the csv-file and other arguments are give via the yaml-file.
+The csv-importer is used to read the data from a given csv-file and prepare it for storage in the database. The path to the csv-file and other arguments are given via the `.yaml` file.
 
-The csv-Importer can work with local csv-files (given as a file path) or remote csv-files (given has http-links).
+The csv-Importer can work with local csv-files (given as a file path) or remote csv-files (using URL links).
 
-The filtering process inside of the csv-importer includes:
+The filtering process inside of the CSV-importer includes:
 *	Removing empty rows
-*	Removing columns not mentioned in the yaml-file
+*	Removing columns not mentioned in the yaml file
 *	Removing rows where fields, that are market not empty in the yaml-file, are empty.
