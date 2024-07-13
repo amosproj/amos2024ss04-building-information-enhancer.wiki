@@ -8,16 +8,104 @@ Our `Building Information Enhancer` tool is designed with a _micro-service_ arch
 
 Our `React-based` frontend is designed to be minimalistic, functional, and easily exchangeable. With one of our key requirements focusing on the backend data lake, while still needing to present our work in a simple, readable fashion, we followed the principle of less is more. The frontend does not execute any data logic, it always fetches the data from the backend using HTTP Rest-API requests, thus can be easily exchanged for other designs, making both it and the backend fully _independent_ of each other and _agnostic_.
 
-Finally, to summarize, the communication between the frontend and the API Gateway happens through HTTP Rest-API requests with GeoJSON provided as a payload.
+The communication between the frontend and the `API Gateway` happens through HTTP Rest-API requests with GeoJSON provided as a payload. The JSON structure for each of the endpoints can be found in the `frontend/src/types` folder or below.
 
 ## ⛩️ API Gateway
 
 Following the principles of the API Gateway, it is the first and only backend component to which the Frontend container connects to. Our gateway provides all necessary API endpoints for accessing our backend micro-services, with its main function being HTTP Request routing and propagation of requests to appropriate backend services. We provide the following endpoints:
 
-- `\getDatasetLists` - for querying the metadata database and providing a list of all available datasets, including their name, ID, a short description, and the main menu icon. 
+- `\getDatasetLists` - for querying the metadata database and providing a list of all available datasets, including their name, ID, a short description, and the main menu icon.
+```ts
+/**
+ * Type for the basicData from the metadata database.
+ */
+export interface DatasetBasicData {
+  datasetId: string;
+  name: string;
+  shortDescription: string;
+  icon: string;
+}
+
+```
 - `\getDatasetMetadata` - for querying the metadata database with the dataset ID as a required parameter. Returns the metadata object of a specific dataset, including its map marker type, map icon, and minimum zoom level, and possibly other dataset-based values.
-- `\getDatasetVieportData` - returns the data for a specified viewport window and the requested dataset. This endpoint corresponds to the viewport of the map window on the frontend, including the top-left and bottom-right coordinates of the map and the zoom level. The request is propagated to the API Composer, which eeturns a list of data points in the `JSON FeatureCollection` format.
+```ts
+/**
+ * Type of the additionalData from the metadata database.
+ */
+export interface DatasetMetaData {
+  icon: string;
+  type: MarkersTypes;
+  longDescription: string;
+  minZoomLevel: number;
+  markersThreshold: number;
+  displayProperty: DisplayProperty[];
+  tables: Table[];
+  polygonColoring: PolygonColoring | null;
+}
+
+/**
+ * Display property type used for the marker popups.
+ */
+export interface DisplayProperty {
+  displayName: string;
+  value: string;
+}
+
+/**
+ * Table type for storing the number of ingested lines for each dataset.
+ */
+export interface Table {
+  name: string;
+  numberOfLines: number;
+}
+
+/**
+ * The map of types of colors for the polygons.
+ */
+export interface PolygonColoring {
+  attributeName: string;
+  colors: PolygonColor[];
+}
+
+/**
+ * Individual entry in the color map.
+ */
+export interface PolygonColor {
+  color: string;
+  values: string[];
+}
+
+```
+- `\getDatasetVieportData` - returns the data for a specified viewport window and the requested dataset. This endpoint corresponds to the viewport of the map window on the frontend, including the top-left and bottom-right coordinates of the map and the zoom level. The request is propagated to the API Composer, which returns a list of data points in the geojson's `FeatureCollection<Geometry>` format.
 - `\getLocationData` - returns data corresponding to a specific location (coordinate or area) selected on the frontend map. When called, it propagates the request to the API Composer, which queries all available datasets in the spatial database and aggregates their results.
+```ts
+/**
+ * A response object from the location endpoint.
+ */
+export interface LocationDataResponse {
+  individualData: DatasetItem[];
+  selectionData: DatasetItem[];
+}
+
+/**
+ * A single dataset row visible in the data view.
+ */
+export interface DatasetItem {
+  displayName: string;
+  value: string | null;
+  datasetID: string | null;
+  coordinate: number[] | null;
+  subdata: SubdataItem[] | null;
+}
+
+/**
+ * Sub rows for the data view and the dataset row.
+ */
+export interface SubdataItem {
+  key: string;
+  value: string;
+}
+```
 
 ## 📊 Metadata Database
 
