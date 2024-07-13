@@ -23,9 +23,31 @@ Following the principles of the API Gateway, it is the first and only backend co
 
 The metadata database is responsible for storing all the metadata regarding the available datasets, including their names, descriptions, minimum zoom level, icons, and possibly more. For our project, we are using the MongoDB docker image and deploying it as a separate container, with other services connecting to it through MongoDB Drivers (such as [MongoDB C# Driver](https://www.mongodb.com/docs/drivers/csharp/current/)). 
 
-The main purpose of the metadata database is to be able to provide all necessary dataset data for all micro-services, behaving similarly to a dataset _registry_. By separating this metadata into a database, we are able to support scaling the system, both in the number of micro-services and the supported geospatial databases.
+The main purpose of the metadata database is to be able to provide all necessary dataset data for all micro-services, behaving similarly to a dataset _registry_. By separating this metadata into a database, we are able to support scaling the system, both in the number of micro-services and the supported geospatial databases. The structure of the metadata document can be seen below.
+```ts
+  {
+    basicData: {
+      DatasetId: string,
+      Name: string,
+      ShortDescription: string,
+      Icon: SVG
+    },
+    additionalData: {
+      Icon: SVG
+      Type: "areas" | "markers" | "none",
+      DataType: "SHAPE" | "CITYGML" | "CSV" | "none",
+      LongDescription: string,
+      MinZoomLevel: int,
+      MarkersThreshold: int,
+      DisplayProperty: [ {displayName: string, value: string} ],
+      PolygonColoring: {attributeName: string, colors: [ {color: string, values: string[] } ]},
+      Tables: {name: string, numberOfLines: number}, // Filled in automatically by the data pipeline.
+    },
+  }
+```
+Where the `basicData` is fetched by the `\getDatasetLists` endpoint and contains dataset's ID, name, short description and an icon. Furthermore, the `additionalData` section is fetched by the `\getDatasetMetadata`endpoint and contains dataset's longer description, type of map markers, marker icon, two map thresholds (`MinZoomLevel` for zoom warning and the `MarkersThreshold` for a zoom level for which polygons are switched into markers), `DisplayProperty` used for on click popups for markers, `PolygonColoring` being a map of colors for polygons with specific parameter values and the `Tables` filled automatically by the data pipeline.
 
-[How the metadata database is used](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/How-the-metadata-database-is-used)
+For each of the supported datasets, such as metadata JSON document is created. For more information about how the metadata database is used, visit the corresponding [metadata page](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/How-the-metadata-database-is-used).
 
 ## 📦 API Composer
 
