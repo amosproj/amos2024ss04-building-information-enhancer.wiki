@@ -14,41 +14,6 @@ Behavior when inserting into a database:
 - `skip`: do not insert when the table already exists.
 - `ignore`: always try to insert regardless if the table already exists or not.
 
-
-## Example Yaml file:
-
-```yaml
-# describe the source
-source:
-  # link | filepath
-  type: URL
-  # filepath or URL pointing to the file.
-  location: https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Downloads/DE/Sachgebiete/Energie/Unternehmen_Institutionen/E_Mobilitaet/Ladesaeulenregister.csv
-  # the format of the data. Options: CSV, SHAPE
-  # SHAPE expects .zip file.
-  data_format: CSV
-options:
-  # skip lines at the beginning
-  skip_lines: 0
-  # discard any rows that have null values
-  discard_null_rows: false
-  # how to deal with existing table. Options: ignore, replace, skip (default).
-  if_table_exists: replace
-# the name of the table in the database
-table_name: EV_charging_stations
-# the delimiter used for CSV datatype.
-delimiter: ";"
-table_cols:
-  - name: Betreiber
-    name_in_table: operator
-    # if this is true, will discard any row that has this column as null. defaults to false.
-    is_not_nullable: true
-  - name: Bundesland
-    name_in_table: state
-    # the sql type of this column. defaults to VARCHAR(500)
-    type: INT
-```
-
 ## Setting up Visual Studio to take a path as an argument in debug mode
 
 To make the import of a `.yaml` file work when starting the application from inside Visual Studio you need to set it up in the properties.
