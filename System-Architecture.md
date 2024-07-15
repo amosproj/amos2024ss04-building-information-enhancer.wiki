@@ -6,7 +6,7 @@ Our `Building Information Enhancer` tool is designed with a _micro-service_ arch
 
 ## 💻 Frontend
 
-Our `React-based` frontend is designed to be minimalistic, functional, and easily exchangeable. With one of our key requirements focusing on the backend data lake, while still needing to present our work in a simple, readable fashion, we followed the principle of less is more. The frontend does not execute any data logic, it always fetches the data from the backend using HTTP Rest-API requests, thus can be easily exchanged for other designs, making both it and the backend fully _independent_ of each other and _agnostic_.
+Our `React-based` frontend is designed to be minimalistic, functional, and easily exchangeable. With one of our key requirements focusing on the backend data lake, while still needing to present our work in a simple, readable fashion, we followed the principle of "less is more". The frontend does not execute any data logic, it always fetches the data from the backend using HTTP Rest-API requests, thus can be easily exchanged for other designs, making both it and the backend fully _independent_ of each other and _dataset agnostic_.
 
 The communication between the frontend and the `API Gateway` happens through HTTP Rest-API requests with GeoJSON provided as a payload. The JSON structure for each of the endpoints can be found in the `frontend/src/types` folder or below.
 
@@ -76,8 +76,8 @@ export interface PolygonColor {
 }
 
 ```
-- `\getDatasetVieportData` - returns the data for a specified viewport window and the requested dataset. This endpoint corresponds to the viewport of the map window on the frontend, including the top-left and bottom-right coordinates of the map and the zoom level. The request is propagated to the API Composer, which returns a list of data points in the geojson's `FeatureCollection<Geometry>` format.
-- `\getLocationData` - returns data corresponding to a specific location (coordinate or area) selected on the frontend map. When called, it propagates the request to the API Composer, which queries all available datasets in the spatial database and aggregates their results.
+- `\getDatasetViewportData` - returns the data for a specified viewport window and the requested dataset. This endpoint corresponds to the viewport of the map window on the frontend, including the top-left and bottom-right coordinates of the map and the zoom level. The request is propagated to the API Composer, which returns a list of data points in the geojson's `FeatureCollection<Geometry>` format.
+- `\loadLocationData` - returns data corresponding to a specific location (coordinate or area) selected on the frontend map. When called, it propagates the request to the API Composer, which queries all available datasets in the spatial database and aggregates their results.
 ```ts
 /**
  * A response object from the location endpoint.
