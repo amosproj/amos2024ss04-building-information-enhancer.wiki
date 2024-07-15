@@ -139,23 +139,25 @@ For each of the supported datasets, such as metadata JSON document is created. F
 
 ## 📦 API Composer
 
-The API Composer is the primary service responsible for querying geospatial databases, acting as a technical interface for accessing the data lake. Written in C#, it connects to these databases to retrieve specific datasets within a given viewport or to query and aggregate results about a specific location from multiple databases and tables. The API Composer is designed to encapsulate the business layer logic of the product.
+The API Composer is the primary service responsible for querying geospatial databases, acting as a technical interface for accessing the data lake. Written in C#, it connects to these databases to retrieve:
+- Specific datasets within a given viewport, corresponding to the `\getDatasetViewportData` endpoint.
+- Or, query and aggregate results about a specific location from multiple databases and tables, corresponding to the `\loadLocationData` endpoint.
 
-The main functions of the API Composer include:
 
-1. Querying the data lake based on dataset metadata.
-2. Aggregating data suitably for analysis.
+The API Composer is designed to encapsulate the business layer logic of the product, with the main functions of the API Composer including querying the data lake based on dataset metadata and aggregating data suitably for analysis. Finally, the results are returned to the `API Gateway` service. An example for on-demand aggregation generated summaries for arbitrary polygons can be seen below.
 
-On-demand aggregation generates summaries for arbitrary polygons:
-![grafik](https://github.com/user-attachments/assets/de8ba314-f844-4a26-907d-de3430f3963d)
-
-This process is supported by returning the data as described in the gateway section.
+<div align="center">
+  <div align="center" style="background-color:#0d1117; padding-bottom: 20px; border-radius:10px">
+    <img src="https://github.com/user-attachments/assets/de8ba314-f844-4a26-907d-de3430f3963d" width="600" alt="Code.ing Group Logo">
+    </br>
+  </div>
+</div>
 
 ## 🗺️ Geospatial Databases
 
-The data lake in our project serves the primary function of storing diverse datasets for user access. It supports multiple geospatial and non-geospatial databases through a microservice-oriented approach, with each database deployed as a separate service and accessible via the API Composer service. Currently, a single geospatial SQL database is in use. This database employs several performance enhancement strategies, including specific data types, index creation, and suitable levels of accuracy. More details on these optimizations can be found here: https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Performance-Considerations-for-FE-and-BE)
+The data lake in our project serves the primary function of storing diverse datasets for user access. It supports multiple geospatial and non-geospatial databases through a microservice-oriented approach, with each database deployed as a separate service and accessible via the API Composer service. Currently, a single geospatial SQL database is in use, namely the `mssql server` with geo-query support.
 
-Specific datasets are injected into the corresponding database using the Data Pipeline tool described below.
+This database employs several performance enhancement strategies, including specific data types, index creation, and suitable levels of accuracy. More details on these optimizations can be found [here](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Performance-Considerations-for-FE-and-BE). Finally, specific datasets are injected into the corresponding database using the Data Pipeline tool described below.
 
 ## 🔌 Data Pipeline
 
