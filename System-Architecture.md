@@ -167,24 +167,25 @@ During this process, for each of the `.yaml` files a new instance of the data pi
 ```yaml
 # describe the source
 source:
-  # link | filepath
+  # Type of the source URL or filepath
   type: URL
-  # filepath or URL pointing to the file.
+  # File path or URL pointing to the data
   location: https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Downloads/DE/Sachgebiete/Energie/Unternehmen_Institutionen/E_Mobilitaet/Ladesaeulenregister.csv
-  # the format of the data. Options: CSV, SHAPE
+  # The format of the data. Options: CSV, SHAPE, CITYGML
   # SHAPE expects .zip file.
   data_format: CSV
 options:
-  # skip lines at the beginning
+  # Skip lines at the beginning
   skip_lines: 0
-  # discard any rows that have null values
+  # Discard any rows that have null values
   discard_null_rows: false
-  # how to deal with existing table. Options: ignore, replace, skip (default).
+  # How to deal with an existing table. Options: ignore, replace, skip (default).
   if_table_exists: replace
 # the name of the table in the database
 table_name: EV_charging_stations
 # the delimiter used for CSV datatype.
 delimiter: ";"
+# Description of the table columns
 table_cols:
   - name: Betreiber
     name_in_table: operator
