@@ -159,9 +159,11 @@ Specific datasets are injected into the corresponding database using the Data Pi
 
 ## 🔌 Data Pipeline
 
-Each data source is defined by a YAML definition file that contains information about the type, structure, and location of the data. The Data Pipeline populates the database based on these datasource descriptions. During this process, appropriate conversions are performed, data is pre-calculated as much as possible, indexes are created, and bounding boxes are calculated.
-For more information about how to use and set up the Data Pipeline, visit a dedicated [Data Pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Data-Pipeline) page. An example `.yaml` file can be seen below:
+The `C#`-based Data Pipeline populates the database with the specified datasets, where for each dataset one or more data sources can be defined. Each data source is represented by a `.yaml` definition file containing information about the data's type, structure, and location, with one example of such a `.yaml` file visible below. The definition files are separated into multiple folders `common`, `development`, and `production`, used appropriately in specific deployments. 
 
+During this process, for each of the `.yaml` files a new instance of the data pipeline is setup, and the data starts being ingested. The source of the data can be either specified as a local file path or a `URL` link used for download. Furthermore, appropriate conversions on the data are performed, some metrics are pre-calculated for further increase in performance, database indexes are created, and bounding boxes are calculated. For more information about how to use and set up the Data Pipeline, visit a dedicated [Data Pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Data-Pipeline) page.
+
+### Example `.yaml` file:
 ```yaml
 # describe the source
 source:
