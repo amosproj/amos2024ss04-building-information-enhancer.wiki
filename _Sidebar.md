@@ -5,7 +5,7 @@
     * [Metadata Database](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/System-Architecture#-metadata-database)
     * [API Composer](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/System-Architecture#-api-composer)
     * [Geospatial Databases](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/System-Architecture#-api-composer)
-    * [Data Pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Data-Pipeline)
+    * [Data Pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/System-Architecture#-data-pipeline)
 * [CI-CD pipeline](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/CI%E2%80%90CD-Pipeline)
 * [Performance Considerations for FE and BE](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Performance-Considerations-for-FE-and-BE)
 * [Meeting Notes](https://github.com/amosproj/amos2024ss04-building-information-enhancer/wiki/Meeting-notes)
